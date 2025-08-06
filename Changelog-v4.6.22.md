@@ -65,21 +65,15 @@ No significant changes.
 
 No significant changes.
 
-## 
-
 ## [ibexa/connect](https://github.com/ibexa/connect) changes between [v4.6.21](https://github.com/ibexa/connect/releases/tag/v4.6.21) and [v4.6.22](https://github.com/ibexa/connect/releases/tag/v4.6.22)
 
 
 No significant changes.
 
-## 
-
 ## [ibexa/connector-dam](https://github.com/ibexa/connector-dam) changes between [v4.6.21](https://github.com/ibexa/connector-dam/releases/tag/v4.6.21) and [v4.6.22](https://github.com/ibexa/connector-dam/releases/tag/v4.6.22)
 
 
 No significant changes.
-
-## 
 
 ## [ibexa/content-forms](https://github.com/ibexa/content-forms) changes between [v4.6.21](https://github.com/ibexa/content-forms/releases/tag/v4.6.21) and [v4.6.22](https://github.com/ibexa/content-forms/releases/tag/v4.6.22)
 
@@ -278,10 +272,6 @@ No significant changes.
 - [IBX-4237](https://issues.ibexa.co/browse/IBX-4237): Changed created filter field styles ([#1371](https://github.com/ibexa/product-catalog/pull/1371))
 - [IBX-6555](https://issues.ibexa.co/browse/IBX-6555): Added placeholder for empty attribute value ([#1368](https://github.com/ibexa/product-catalog/pull/1368))
 
-## 
-
-## 
-
 ## [ibexa/rest](https://github.com/ibexa/rest) changes between [v4.6.21](https://github.com/ibexa/rest/releases/tag/v4.6.21) and [v4.6.22](https://github.com/ibexa/rest/releases/tag/v4.6.22)
 
 
@@ -311,8 +301,6 @@ No significant changes.
 
 
 No significant changes.
-
-## 
 
 ## [ibexa/site-context](https://github.com/ibexa/site-context) changes between [v4.6.21](https://github.com/ibexa/site-context/releases/tag/v4.6.21) and [v4.6.22](https://github.com/ibexa/site-context/releases/tag/v4.6.22)
 
